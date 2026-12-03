@@ -1,131 +1,39 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Stullet — software, backend e automação" />
+</p>
 
-# 👋 Hey, I'm **Stullet**
+<h1 align="center">Olá, eu sou Stullet.</h1>
 
-### Software Engineer • Backend Developer • Automation
+<p align="center">
+  Desenvolvo ferramentas e experiências digitais com atenção à arquitetura, integração e experiência de quem usa.
+</p>
 
-Building **scalable systems, automation tools and digital experiences** with a focus on clean architecture and performance.
-
-<br>
-
-![JavaScript](https://skillicons.dev/icons?i=js,nodejs,express,mongodb,postgres,mysql,aws,docker,git,github\&theme=dark)
-
-<br><br>
-
-<a href="https://github.com/stulletdev">
-  <img src="https://img.shields.io/github/followers/stulletdev?style=for-the-badge&logo=github&label=Followers&color=18181b" />
-</a>
-<a href="https://github.com/stulletdev?tab=repositories">
-  <img src="https://img.shields.io/github/stars/stulletdev?style=for-the-badge&logo=github&label=Stars&color=18181b" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/stulletdev?tab=repositories">Projetos</a> ·
+  <a href="https://github.com/stulletdev/Samp-Cef">Samp Cef</a> ·
+  <a href="https://github.com/stulletdev/Samp-Cef/discussions/1">Acompanhe o desenvolvimento</a>
+</p>
 
 ---
 
-## 🧠 About Me
+### Em que estou trabalhando
 
-```js
-const stullet = {
-    role: "Software Engineer",
-    focus: [
-        "Backend Development",
-        "Automation",
-        "Scalable Systems",
-        "APIs & Integrations"
-    ],
+**[Samp Cef](https://github.com/stulletdev/Samp-Cef)** — uma base de desenvolvimento para criar interfaces HTML, CSS e JavaScript dentro do SA-MP, controladas pela gamemode em Pawn. O projeto reúne um launcher Windows em Electron, servidor open.mp e integração nativa com CEF em Rust.
 
-    languages: ["JavaScript", "Node.js"],
+> Já foram validados dentro do GTA a renderização da interface, o clique JavaScript → Pawn e o fechamento com Esc. O suporte a uma build específica do SA-MP R5-1 é experimental; veja o [estado e os limites documentados](https://github.com/stulletdev/Samp-Cef/blob/main/docs/STATUS.md).
 
-    databases: [
-        "MongoDB",
-        "PostgreSQL",
-        "MySQL"
-    ],
+**[Ver código e demonstrações →](https://github.com/stulletdev/Samp-Cef)**
 
-    infrastructure: [
-        "AWS",
-        "Docker",
-        "Linux"
-    ],
+### Áreas de interesse
 
-    currentlyBuilding: "New ideas & experimental projects"
-};
-```
+`Backend & integrações` · `Automação` · `Ferramentas para desenvolvedores` · `Interfaces para jogos`
+
+### Tecnologias neste projeto
+
+`Rust` · `Pawn` · `JavaScript` · `Node.js` · `Electron` · `HTML/CSS` · `open.mp` · `CEF`
 
 ---
 
-## ⚡ What I Build
-
-| Area           | Technologies                     |
-| -------------- | -------------------------------- |
-| **Backend**    | Node.js · Express · REST APIs    |
-| **Databases**  | MongoDB · PostgreSQL · MySQL     |
-| **Cloud**      | AWS · EC2 · S3 · Docker          |
-| **Automation** | Puppeteer · Web Scraping · Bots  |
-| **Discord**    | Discord.js · Bots · Integrations |
-| **Tools**      | Git · GitHub · Linux             |
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/stulletdev">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=stulletdev&repo=StarryBot&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-> More projects are constantly being built, tested and improved.
-
----
-
-## 📊 GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=stulletdev&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stulletdev&layout=compact&hide_border=true&theme=tokyonight" />
-
-</div>
-
----
-
-## 🐍 Contribution Journey
-
-<div align="center">
-
-![Snake animation](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
-
-</div>
-
----
-
-## 🌐 Connect
-
-<div align="center">
-
-<a href="https://github.com/stulletdev">
-<img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://stulletdev.camposcloud.app/">
-<img src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### *"Turning ideas into systems."*
-
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=stulletdev\&style=for-the-badge\&color=18181b\&label=PROFILE+VIEWS)
-
-</div>
+<p align="center">
+  <sub>Projetos públicos, documentação e código em <a href="https://github.com/stulletdev?tab=repositories">github.com/stulletdev</a>.</sub>
+</p>
