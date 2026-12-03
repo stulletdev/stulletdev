@@ -1,39 +1,11 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Stullet — software, backend e automação" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Stullet — web, backend e jogos" />
 </p>
 
-<h1 align="center">Olá, eu sou Stullet.</h1>
+## Oi, eu sou o Stullet.
 
-<p align="center">
-  Desenvolvo ferramentas e experiências digitais com atenção à arquitetura, integração e experiência de quem usa.
-</p>
+Gosto de construir coisas para web e jogos. Trabalho bastante com a parte de trás das aplicações, mas também curto mexer na interface — especialmente quando as duas precisam conversar direito.
 
-<p align="center">
-  <a href="https://github.com/stulletdev?tab=repositories">Projetos</a> ·
-  <a href="https://github.com/stulletdev/Samp-Cef">Samp Cef</a> ·
-  <a href="https://github.com/stulletdev/Samp-Cef/discussions/1">Acompanhe o desenvolvimento</a>
-</p>
+Por aqui você vai encontrar projetos em **JavaScript/Node.js, Rust e Pawn**. Alguns são mais voltados para servidores, outros para interfaces ou ferramentas que eu queria ver funcionando. Nem tudo está acabado — faz parte.
 
----
-
-### Em que estou trabalhando
-
-**[Samp Cef](https://github.com/stulletdev/Samp-Cef)** — uma base de desenvolvimento para criar interfaces HTML, CSS e JavaScript dentro do SA-MP, controladas pela gamemode em Pawn. O projeto reúne um launcher Windows em Electron, servidor open.mp e integração nativa com CEF em Rust.
-
-> Já foram validados dentro do GTA a renderização da interface, o clique JavaScript → Pawn e o fechamento com Esc. O suporte a uma build específica do SA-MP R5-1 é experimental; veja o [estado e os limites documentados](https://github.com/stulletdev/Samp-Cef/blob/main/docs/STATUS.md).
-
-**[Ver código e demonstrações →](https://github.com/stulletdev/Samp-Cef)**
-
-### Áreas de interesse
-
-`Backend & integrações` · `Automação` · `Ferramentas para desenvolvedores` · `Interfaces para jogos`
-
-### Tecnologias neste projeto
-
-`Rust` · `Pawn` · `JavaScript` · `Node.js` · `Electron` · `HTML/CSS` · `open.mp` · `CEF`
-
----
-
-<p align="center">
-  <sub>Projetos públicos, documentação e código em <a href="https://github.com/stulletdev?tab=repositories">github.com/stulletdev</a>.</sub>
-</p>
+**[Dá uma olhada nos meus repositórios →](https://github.com/stulletdev?tab=repositories)**
